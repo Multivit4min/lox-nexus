@@ -17,11 +17,11 @@
   },
   "dependencies": {
     "@lox-nexus/plugin-sdk": "*",
-    "mqtt": "^5.16.1"
+    "mqtt": "^5.17.0"
   },
   "devDependencies": {
     "aedes": "^1.2.0",
     "esbuild": "^0.28.2",
-    "ws": "^8.18.3"
+    "ws": "^8.23.1"
   }
 }
