@@ -11,8 +11,8 @@
     "dev": "npm run reference && node --import tsx src/main.ts --watch"
   },
   "devDependencies": {
-    "markdown-it": "^15.0.3",
-    "shiki": "^4.5.0",
+    "markdown-it": "^15.1.0",
+    "shiki": "^4.6.1",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1",
     "zod": "^4.6.7"
